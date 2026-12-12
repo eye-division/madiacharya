@@ -45,6 +45,8 @@ MA Fine Art, Cardiff Institute, University of Wales, Cardiff
 
 ### SELECTED GROUP EXHIBITIONS
 
+2026 **Things Fall,** Exeter Phoenix Gallery, Exeter
+
 2026 **2O/20 Futures**, London College of Fashion
 
 2025 **Manchester Art Fair,**  Second Act Gallery
